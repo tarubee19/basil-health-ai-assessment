@@ -1,4 +1,4 @@
-# EEG × Deep Learning: live exam submission
+# Auditing an EEG motor-imagery pipeline
 
 Motor-imagery decoding (imagined **both fists vs both feet**) on PhysioNet EEGBCI, subjects 1–10, 64 channels, 160 Hz.
 The full write-up, with every number, is in **[ANSWERS.md](ANSWERS.md)**.
